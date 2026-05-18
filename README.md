@@ -8,9 +8,9 @@ SaltBahis; kullanıcıların spor, casino ve eğlence içerikleri hakkında bilg
 
 ## Faydalı Bağlantılar
 
-- Resmi site: https://saltbahis.com
-- SaltBahis giriş rehberi: https://saltbahis.com
-- Güncel bağlantı ve duyurular: https://saltbahis.com
+- Resmi site: https://saltbahis.me
+- SaltBahis giriş rehberi: https://saltbahis.me
+- Güncel bağlantı ve duyurular: https://saltbahis.me
 
 ## SaltBahis Kullanıcı Rehberi
 
